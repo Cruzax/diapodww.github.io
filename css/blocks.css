@@ -1,0 +1,198 @@
+/* ============================================================
+   BLOCKS.CSS — Blocs info · Listes · Timeline · Stats
+                Plugin items · Tags · Badges · DWWM · Comparatif
+   ============================================================ */
+
+/* ── BLOCS INFO ── */
+.ib {
+  border-top: 1px solid var(--bdr);
+  padding-top: .75em;
+  margin-top: .75em;
+}
+.ib:first-child { border-top: none; padding-top: 0; margin-top: 0; }
+.ib h4 {
+  font-size: clamp(12px, 1.05vw, 15px);
+  color: var(--white);
+  margin-bottom: .1em;
+}
+.ib p {
+  font-size: clamp(11px, .95vw, 13px);
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ── LISTES AVEC PUCES ── */
+.items {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: .5em;
+  margin-top: .5em;
+}
+.items li {
+  display: flex;
+  align-items: flex-start;
+  gap: .65em;
+  font-size: clamp(12px, 1.06vw, 16px);
+  line-height: 1.65;
+  color: var(--txt);
+}
+.items li::before {
+  content: '';
+  flex-shrink: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  margin-top: .58em;
+  background: var(--muted);
+}
+.items-mar  li::before { background: var(--mar); }
+.items-gold li::before { background: var(--gold); }
+
+/* ── TIMELINE ── */
+.tl { display: flex; flex-direction: column; gap: .7em; }
+.tl-i {
+  display: flex;
+  gap: .9em;
+  align-items: flex-start;
+}
+.tl-d {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: .4em;
+  background: var(--muted);
+}
+.tl-d-mar  { background: var(--mar); }
+.tl-d-gold { background: var(--gold); }
+.tl-t h4 {
+  font-size: clamp(12px, 1.05vw, 15px);
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: .1em;
+}
+.tl-t p {
+  font-size: clamp(11px, .95vw, 13px);
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+/* ── GRANDES STATS ── */
+.big-stat { display: flex; flex-direction: column; gap: .06em; }
+.big-n {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: clamp(36px, 5vw, 72px);
+  line-height: 1;
+  color: var(--white);
+}
+.big-l {
+  font-size: clamp(10px, .88vw, 13px);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .14em;
+}
+
+/* ── PLUGIN ITEM ── */
+.pi {
+  padding: .85em 1em .85em 0;
+  border-bottom: 1px solid rgba(255, 255, 255, .06);
+  display: flex;
+  flex-direction: column;
+  gap: .18em;
+}
+.pi:last-child { border-bottom: none; }
+.pi-name {
+  font-family: monospace;
+  font-size: clamp(10px, .88vw, 12px);
+  color: var(--mar2);
+  margin-bottom: .2em;
+  display: block;
+}
+.pi h4 { font-size: clamp(13px, 1.12vw, 16px); color: var(--white); margin: 0; }
+.pi p  { font-size: clamp(11px, .95vw, 13px);  color: var(--muted);  line-height: 1.55; margin: 0; }
+
+/* ── TAGS ── */
+.tags { display: flex; flex-wrap: wrap; gap: .35em; margin-top: .6em; }
+.tag {
+  display: inline-block;
+  padding: .22em .7em;
+  border-radius: 4px;
+  font-size: clamp(9px, .78vw, 11px);
+  font-weight: 600;
+  letter-spacing: .03em;
+}
+.tag-n    { background: rgba(0,0,0,.05);    color: rgba(28,21,18,.55);  border: 1px solid rgba(0,0,0,.1); }
+.tag-mar  { background: rgba(181,45,30,.1); color: var(--mar2);         border: 1px solid rgba(181,45,30,.22); }
+.tag-gold { background: rgba(122,88,8,.1);  color: var(--gold2);        border: 1px solid rgba(122,88,8,.2); }
+.tag-w    { background: rgba(0,0,0,.07);    color: rgba(28,21,18,.7);   border: 1px solid rgba(0,0,0,.12); }
+
+/* ── SKILL BADGES ── */
+.sk-list { display: flex; flex-wrap: wrap; gap: .32em; margin-top: .5em; }
+.sk {
+  padding: .25em .7em;
+  border-radius: 4px;
+  font-size: clamp(9px, .78vw, 11px);
+  font-weight: 500;
+  background: rgba(0,0,0,.05);
+  color: rgba(28,21,18,.45);
+  border: 1px solid rgba(0,0,0,.09);
+}
+.sk-mar  { background: rgba(181,45,30,.1);  color: var(--mar2);  border-color: rgba(181,45,30,.2); }
+.sk-gold { background: rgba(122,88,8,.1);   color: var(--gold2); border-color: rgba(122,88,8,.2); }
+.sk-w    { background: rgba(0,0,0,.07);     color: rgba(28,21,18,.6); border-color: rgba(0,0,0,.11); }
+
+/* ── BLOCS DWWM ── */
+.dwwm {
+  padding: .9em 1.1em;
+  border-top: 2px solid var(--bdr);
+}
+.dwwm:first-child { border-top: none; }
+.dwwm-n {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(18px, 2vw, 28px);
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: .25em;
+  color: rgba(243, 237, 230, .2);
+}
+
+/* ── TABLEAU COMPARATIF ── */
+.cmp { width: 100%; border-collapse: collapse; font-size: clamp(10px, .9vw, 13px); }
+.cmp th {
+  padding: .55em .9em;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(0,0,0,.12);
+  color: rgba(28,21,18,.45);
+  font-size: clamp(9px, .78vw, 11px);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+.cmp td {
+  padding: .5em .9em;
+  border-bottom: 1px solid rgba(0,0,0,.06);
+  vertical-align: middle;
+  color: var(--txt);
+  text-align: left;
+}
+.cmp tr:last-child td { border-bottom: none; }
+.cmp tr:hover td      { background: rgba(0,0,0,.025); }
+.cm  { color: var(--mar2); }
+.cg  { color: var(--gold2); }
+
+/* ── DARK MODE ── */
+html[data-theme="dark"] .tag-n              { background: rgba(255,255,255,.06);   color: rgba(243,237,230,.5);   border: 1px solid rgba(255,255,255,.08); }
+html[data-theme="dark"] .tag-mar            { background: rgba(200,57,42,.14);     border: 1px solid rgba(200,57,42,.25); }
+html[data-theme="dark"] .tag-gold           { background: rgba(201,168,76,.13);    border: 1px solid rgba(201,168,76,.22); }
+html[data-theme="dark"] .tag-w              { background: rgba(255,255,255,.1);    color: rgba(243,237,230,.8);   border: 1px solid rgba(255,255,255,.15); }
+
+html[data-theme="dark"] .sk                 { background: rgba(255,255,255,.05);   color: rgba(243,237,230,.45);  border: 1px solid rgba(255,255,255,.07); }
+html[data-theme="dark"] .sk-mar             { background: rgba(200,57,42,.12);     border-color: rgba(200,57,42,.2); }
+html[data-theme="dark"] .sk-gold            { background: rgba(201,168,76,.11);    border-color: rgba(201,168,76,.2); }
+html[data-theme="dark"] .sk-w               { background: rgba(255,255,255,.09);   color: rgba(243,237,230,.65);  border-color: rgba(255,255,255,.12); }
+
+html[data-theme="dark"] .cmp th             { border-bottom: 1px solid rgba(255,255,255,.1);  color: rgba(243,237,230,.5); }
+html[data-theme="dark"] .cmp td             { border-bottom: 1px solid rgba(255,255,255,.05); }
+html[data-theme="dark"] .cmp tr:hover td    { background: rgba(255,255,255,.02); }

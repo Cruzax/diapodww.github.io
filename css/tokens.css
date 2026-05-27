@@ -1,0 +1,61 @@
+/* ============================================================
+   TOKENS.CSS — Variables CSS · Couleurs · Surfaces
+   Changer la typo ? → main.css
+   Changer une couleur ? → ici
+   ============================================================ */
+
+/* ── LIGHT (défaut) ── */
+:root {
+  /* Fonds */
+  --bg:       #F5F0E8;
+  --bg2:      #EDE7DC;
+
+  /* Surfaces & bordures */
+  --sur:      rgba(0, 0, 0, .04);
+  --bdr:      rgba(0, 0, 0, .09);
+  --sur-icon: rgba(0, 0, 0, .06);
+  --sur-card: rgba(0, 0, 0, .03);
+
+  /* Rouge MAR */
+  --mar:      #B52D1E;
+  --mar2:     #C8392A;
+
+  /* Or / Ambre */
+  --amber:    #A06B10;
+  --gold:     #7A5808;
+  --gold2:    #8B6A10;
+
+  /* Texte */
+  --white:    #1C1512;   /* "blanc" = texte fort en light mode */
+  --txt:      #3D3530;
+  --muted:    #8A7A70;
+  --ink:      #F5F0E8;   /* couleur d'encre inversée (fond) */
+}
+
+/* ── DARK ── */
+html[data-theme="dark"] {
+  /* Fonds */
+  --bg:       #0D0C0A;
+  --bg2:      #151410;
+
+  /* Surfaces & bordures */
+  --sur:      rgba(255, 255, 255, .045);
+  --bdr:      rgba(255, 255, 255, .07);
+  --sur-icon: rgba(255, 255, 255, .06);
+  --sur-card: rgba(255, 255, 255, .025);
+
+  /* Rouge MAR */
+  --mar:      #C8392A;
+  --mar2:     #E05540;
+
+  /* Or / Ambre */
+  --amber:    #D4922A;
+  --gold:     #C9A84C;
+  --gold2:    #DFC06A;
+
+  /* Texte */
+  --white:    #F3EDE6;
+  --txt:      #C8C0B6;
+  --muted:    #635D57;
+  --ink:      #0D0C0A;
+}

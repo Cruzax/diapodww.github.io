@@ -1,0 +1,218 @@
+/* ============================================================
+   MAIN.CSS — Reset · Typo · Layout · Deck
+   Les variables sont dans css/tokens.css
+   ============================================================ */
+
+/* ── RESET ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  font-family: 'Saira', system-ui, sans-serif;
+  color: var(--txt);
+}
+
+/* ── TYPOGRAPHIE ── */
+.kicker {
+  font-size: clamp(10px, .82vw, 12px);
+  font-weight: 600;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: .55em;
+  display: block;
+}
+.kicker-mar  { color: rgba(181, 45, 30, .85); }
+.kicker-gold { color: rgba(122, 88,  8, .85); }
+
+h1 {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(44px, 6.8vw, 100px);
+  line-height: 1.03;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -.02em;
+}
+
+h2 {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(26px, 3.4vw, 52px);
+  line-height: 1.1;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -.015em;
+  margin-bottom: .2em;
+}
+
+h3 {
+  font-size: clamp(14px, 1.3vw, 19px);
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: .3em;
+  line-height: 1.3;
+}
+
+h4 {
+  font-size: clamp(12px, 1.08vw, 15px);
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: .2em;
+}
+
+p, li {
+  font-size: clamp(12px, 1.08vw, 16px);
+  line-height: 1.8;
+  color: var(--txt);
+}
+
+.lead {
+  font-size: clamp(15px, 1.55vw, 22px);
+  line-height: 1.65;
+  color: var(--txt);
+  font-weight: 300;
+  opacity: .75;
+}
+
+em { font-style: italic; }
+
+code {
+  font-size: .86em;
+  font-family: 'Consolas', 'Courier New', monospace;
+  background: rgba(0, 0, 0, .07);
+  padding: .05em .35em;
+  border-radius: 3px;
+  color: rgba(28, 21, 18, .78);
+}
+
+/* ── SÉPARATEURS ── */
+.sep {
+  width: 32px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--muted);
+  margin: .6em 0 1em;
+  opacity: .5;
+}
+.sep-mar   { background: var(--mar); opacity: 1; }
+.sep-gold  { background: var(--gold); opacity: 1; }
+.sep-white { background: var(--white); opacity: .25; }
+
+/* ── LAYOUT ── */
+.row {
+  display: flex;
+  gap: 4%;
+  align-items: center;
+  width: 100%;
+}
+.row.top { align-items: flex-start; }
+
+.col     { flex: 1; min-width: 0; }
+.col-38  { flex: 0 0 38%; }
+.col-44  { flex: 0 0 44%; }
+.col-50  { flex: 0 0 50%; }
+.col-55  { flex: 0 0 55%; }
+.col-62  { flex: 0 0 62%; }
+
+.g2 { display: grid; grid-template-columns: 1fr 1fr; gap: .75em; }
+.g3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .75em; }
+.g4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: .7em; }
+
+/* ── DECK & SLIDES ── */
+.deck {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 4.5vh 5.5vw;
+  background: var(--bg);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity .45s cubic-bezier(.22, 1, .36, 1),
+    transform .45s cubic-bezier(.22, 1, .36, 1);
+  transform: translateX(48px) scale(.99);
+  overflow: hidden;
+}
+.slide.active {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+.slide.exit {
+  opacity: 0;
+  transform: translateX(-48px) scale(.99);
+}
+.slide.center {
+  align-items: center;
+  text-align: center;
+}
+
+/* ── CENTRAGE DES SLIDES ── */
+/* Les slides .center centrent tout (titre 01, 21, etc.) */
+/* Les slides sans .center : on centre quand même kicker/h2/sep via flex self */
+.slide > .kicker,
+.slide > h2,
+.slide > .sep {
+  align-self: center;
+  text-align: center;
+}
+/* Exception : slides avec contenu très dense à gauche conservent l'alignement gauche */
+.slide.left-align > .kicker,
+.slide.left-align > h2,
+.slide.left-align > .sep {
+  align-self: flex-start;
+  text-align: left;
+}
+
+/* ── COULEURS DE SECTION ── */
+.bg-mar  { background: linear-gradient(150deg, #FAE8E4 0%, #F5E0DC 55%, #F5F0E8 100%); }
+.bg-gold { background: linear-gradient(150deg, #FBF3E0 0%, #F5EAC8 55%, #F5F0E8 100%); }
+
+/* ── DÉCORATIONS ── */
+.deco-num {
+  position: absolute;
+  right: -2vw;
+  bottom: -4vh;
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-style: italic;
+  font-size: clamp(120px, 18vw, 260px);
+  line-height: 1;
+  color: rgba(0, 0, 0, .05);
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: -.04em;
+}
+.deco-num-mar  { color: rgba(181, 45, 30, .1); }
+.deco-num-gold { color: rgba(122, 88,  8, .1); }
+
+/* ── DARK MODE — overrides non-variables ── */
+html[data-theme="dark"] .kicker-mar        { color: rgba(200, 57, 42, .75); }
+html[data-theme="dark"] .kicker-gold       { color: rgba(201, 168, 76, .75); }
+html[data-theme="dark"] code               { background: rgba(255,255,255,.08); color: rgba(243,237,230,.8); }
+html[data-theme="dark"] .bg-mar            { background: linear-gradient(150deg, #140602 0%, #1C0905 55%, #0D0C0A 100%); }
+html[data-theme="dark"] .bg-gold           { background: linear-gradient(150deg, #110D02 0%, #1A1404 55%, #0D0C0A 100%); }
+html[data-theme="dark"] .deco-num          { color: rgba(255,255,255,.03); }
+html[data-theme="dark"] .deco-num-mar      { color: rgba(200,57,42,.06); }
+html[data-theme="dark"] .deco-num-gold     { color: rgba(201,168,76,.06); }
+
+.stripe          { position: absolute; pointer-events: none; }
+.stripe-t        { top: 0; left: 0; right: 0; height: 3px; }
+.stripe-l        { top: 0; left: 0; bottom: 0; width: 3px; }
+.stripe-mar      { background: var(--mar); }
+.stripe-gold     { background: var(--gold); }

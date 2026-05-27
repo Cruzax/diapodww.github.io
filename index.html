@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soutenance DWWM — Benjamin Scheurer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&family=Saira:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/frames.css">
+  <link rel="stylesheet" href="css/syntax.css">
+  <link rel="stylesheet" href="css/blocks.css">
+  <link rel="stylesheet" href="css/nav.css">
+</head>
+<body>
+<div class="deck">
+
+  <!-- ══════════════════════════════════════════
+       01 · TITRE
+  ══════════════════════════════════════════ -->
+  <section class="slide center active" data-title="Soutenance DWWM">
+    <div class="stripe stripe-t stripe-gold"></div>
+    <span class="kicker kicker-gold">Soutenance de fin de formation</span>
+    <h1>Développeur Web<br>&amp; Web Mobile</h1>
+    <div class="sep sep-gold" style="margin:.8em auto 1em;"></div>
+    <p class="lead">Benjamin Scheurer &nbsp;·&nbsp; Promotion 2024 – 2025</p>
+    <p style="margin-top:1.6em; font-size:clamp(9px,.75vw,11px); color:var(--muted); letter-spacing:.18em; text-transform:uppercase;">Titre Professionnel Niveau 5 &nbsp;·&nbsp; DWWM</p>
+    <div class="deco-num deco-num-gold" style="font-style:italic;">DWWM</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       02 · CONTEXTE
+  ══════════════════════════════════════════ -->
+  <section class="slide center" data-title="Contexte — 2 clients, 2 sites">
+    <div class="stripe stripe-l stripe-mar"></div>
+    <span class="kicker kicker-mar">Stage de 2 mois</span>
+    <h2>Deux projets,<br><em>un stage</em></h2>
+    <div class="sep sep-mar"></div>
+    <div class="row" style="margin-top:1.8em; gap:3%; align-items:stretch;">
+      <div class="col" style="background:rgba(200,57,42,.06); border:1px solid rgba(200,57,42,.18); border-radius:10px; padding:1.4em 1.6em;">
+        <span class="kicker kicker-mar" style="font-size:clamp(7px,.6vw,9px); margin-bottom:.4em;">Projet 01</span>
+        <h3 style="font-size:clamp(15px,1.5vw,22px); margin-bottom:.5em;">Association MAR</h3>
+        <p>Site vitrine WordPress pour une association de théâtre-forum bisontine. Spectacles, actualités, équipe, formulaire de contact.</p>
+        <div class="tags" style="margin-top:.9em; justify-content:center;">
+          <span class="tag tag-mar">WordPress</span>
+          <span class="tag tag-mar">PHP OOP</span>
+          <span class="tag tag-mar">Bootstrap 5</span>
+          <span class="tag tag-n">Associatif</span>
+        </div>
+      </div>
+      <div class="col" style="background:rgba(201,168,76,.06); border:1px solid rgba(201,168,76,.18); border-radius:10px; padding:1.4em 1.6em;">
+        <span class="kicker kicker-gold" style="font-size:clamp(7px,.6vw,9px); margin-bottom:.4em;">Projet 02</span>
+        <h3 style="font-size:clamp(15px,1.5vw,22px); margin-bottom:.5em;">Club Partenaires d'Affaires</h3>
+        <p>Site premium WordPress pour un club de networking professionnel. Actualités, événements, vidéos portrait 9:16, CPT sur mesure.</p>
+        <div class="tags" style="margin-top:.9em; justify-content:center;">
+          <span class="tag tag-gold">WordPress</span>
+          <span class="tag tag-gold">PHP OOP</span>
+          <span class="tag tag-gold">Custom Post Types</span>
+          <span class="tag tag-n">Networking</span>
+        </div>
+      </div>
+    </div>
+    <div class="deco-num">02</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       03 · STACK & OUTILS
+  ══════════════════════════════════════════ -->
+  <section class="slide center" data-title="Stack & outils">
+    <div class="stripe stripe-l stripe-gold"></div>
+    <span class="kicker kicker-gold">Environnement de travail</span>
+    <h2>Stack &amp; outils</h2>
+    <div class="sep sep-gold"></div>
+    <div class="g3" style="margin-top:1.4em;">
+      <div style="display:flex; align-items:center; gap:.85em; padding:.9em 1em; background:var(--sur); border:1px solid var(--bdr); border-radius:8px;">
+        <img src="assets/mamp.png" style="width:34px; height:34px; object-fit:contain; flex-shrink:0; border-radius:5px;">
+        <div>
+          <h4 style="margin-bottom:.1em;">MAMP</h4>
+          <p style="font-size:clamp(9px,.76vw,11px); line-height:1.5;">Apache + PHP + MySQL en local</p>
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:.85em; padding:.9em 1em; background:var(--sur); border:1px solid var(--bdr); border-radius:8px;">
+        <img src="assets/vscode.jpg" style="width:34px; height:34px; object-fit:contain; flex-shrink:0; border-radius:5px;">
+        <div>
+          <h4 style="margin-bottom:.1em;">VS Code</h4>
+          <p style="font-size:clamp(9px,.76vw,11px); line-height:1.5;">Éditeur principal + extensions PHP</p>
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:.85em; padding:.9em 1em; background:var(--sur); border:1px solid var(--bdr); border-radius:8px;">
+        <img src="assets/github.png" style="width:34px; height:34px; object-fit:contain; flex-shrink:0; border-radius:5px;">
+        <div>
+          <h4 style="margin-bottom:.1em;">GitHub</h4>
+          <p style="font-size:clamp(9px,.76vw,11px); line-height:1.5;">Versionning + GitHub Pages preview</p>
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:.85em; padding:.9em 1em; background:var(--sur); border:1px solid var(--bdr); border-radius:8px;">
+        <img src="assets/wordpress.png" style="width:34px; height:34px; object-fit:contain; flex-shrink:0; border-radius:5px;">
+        <div>
+          <h4 style="margin-bottom:.1em;">WordPress</h4>
+          <p style="font-size:clamp(9px,.76vw,11px); line-height:1.5;">CMS — thèmes &amp; plugins sur mesure</p>
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:.85em; padding:.9em 1em; background:var(--sur); border:1px solid var(--bdr); border-radius:8px;">
+        <img src="assets/PhpMyAdmin_logo.png" style="width:34px; height:34px; object-fit:contain; flex-shrink:0; border-radius:5px;">
+        <div>
+          <h4 style="margin-bottom:.1em;">phpMyAdmin</h4>
+          <p style="font-size:clamp(9px,.76vw,11px); line-height:1.5;">Gestion des bases de données MySQL</p>
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:.85em; padding:.9em 1em; background:var(--sur); border:1px solid var(--bdr); border-radius:8px;">
+        <img src="assets/WPvividlogo.png" style="width:34px; height:34px; object-fit:contain; flex-shrink:0; border-radius:5px;">
+        <div>
+          <h4 style="margin-bottom:.1em;">WPvivid</h4>
+          <p style="font-size:clamp(9px,.76vw,11px); line-height:1.5;">Migration local → production</p>
+        </div>
+      </div>
+    </div>
+    <div class="deco-num deco-num-gold">03</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       04 · MAQUETTE → GITHUB PAGES
+  ══════════════════════════════════════════ -->
+  <section class="slide" data-title="Workflow — Maquette HTML → GitHub Pages">
+    <div class="stripe stripe-l stripe-mar"></div>
+    <span class="kicker">Workflow commun aux deux projets</span>
+    <h2>Maquette HTML statique<br><em>→ GitHub Pages</em></h2>
+    <div class="sep"></div>
+    <div class="row" style="margin-top:1.4em; gap:4%; align-items:center;">
+      <div class="col">
+        <div class="tl">
+          <div class="tl-i">
+            <div class="tl-d tl-d-mar"></div>
+            <div class="tl-t">
+              <h4>01 · Intégration HTML / CSS statique</h4>
+            </div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d tl-d-mar"></div>
+            <div class="tl-t">
+              <h4>02 · Push sur GitHub</h4>
+            </div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d tl-d-mar"></div>
+            <div class="tl-t">
+              <h4>03 · URL publique → client</h4>
+            </div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d"></div>
+            <div class="tl-t">
+              <h4>04 · Itérations &amp; validation</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-44">
+        <div class="browser">
+          <div class="browser-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <div class="burl">benjaminxben.github.io/mar-maquette</div>
+          </div>
+          <img src="assets/maquettegithub.png" style="width:100%; display:block; border-radius:0 0 4px 4px; object-fit:cover;">
+        </div>
+        <div style="display:flex; gap:.7em; margin-top:.75em;">
+          <div class="big-stat" style="flex:1;">
+            <span class="big-n" style="font-size:clamp(22px,2.4vw,36px); color:var(--mar2);">0€</span>
+            <span class="big-l">Hébergement gratuit</span>
+          </div>
+          <div class="big-stat" style="flex:1;">
+            <span class="big-n" style="font-size:clamp(22px,2.4vw,36px);">∞</span>
+            <span class="big-l">Infini modifications</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="deco-num">04</div>
+  </section>
+
+  <!-- ════════════════════════════════════
+       ── ASSOCIATION MAR ──
+  ════════════════════════════════════ -->
+
+  <!-- ══════════════════════════════════════════
+       — TRANSITION PROJET 01 —
+  ══════════════════════════════════════════ -->
+  <section class="slide center bg-mar" data-title="Projet 01 — Association MAR">
+    <div class="stripe stripe-t stripe-mar"></div>
+    <span class="kicker kicker-mar">Stage DWWM · 2024 – 2025</span>
+    <div style="display:flex; align-items:baseline; gap:.3em; justify-content:center; line-height:1;">
+      <span style="font-family:'Playfair Display',serif; font-weight:900; font-size:clamp(18px,2.2vw,32px); color:var(--mar2); align-self:center; padding-bottom:.15em;">Projet</span>
+      <span style="font-family:'Playfair Display',serif; font-weight:900; font-style:italic; font-size:clamp(100px,18vw,220px); color:var(--mar2); letter-spacing:-.04em; opacity:.9;">01</span>
+    </div>
+    <h1 style="font-size:clamp(32px,4.5vw,68px); margin-top:-.1em; letter-spacing:-.02em;">Association MAR</h1>
+    <div class="sep sep-mar" style="margin:.9em auto 1em;"></div>
+    <p class="lead" style="font-size:clamp(13px,1.2vw,18px);">Théâtre de l'opprimé &nbsp;·&nbsp; Besançon &nbsp;·&nbsp; <span style="color:var(--mar2);">assomar.fr</span></p>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       05 · BRIEF MAR
+  ══════════════════════════════════════════ -->
+  <section class="slide bg-mar" data-title="Brief client — Association MAR">
+    <div class="stripe stripe-t stripe-mar"></div>
+    <span class="kicker kicker-mar">Projet 01 · Association MAR</span>
+    <h2>Brief client</h2>
+    <div class="sep sep-mar"></div>
+    <div class="row top" style="margin-top:1.4em; gap:4%;">
+      <div class="col">
+        <div class="ib">
+          <h4>L'association</h4>
+          <p><strong style="color:var(--mar2);">MAR</strong> — Méthodes Alternatives de Régulation. Association bisontine de <strong>théâtre-forum</strong> : le public monte sur scène pour proposer des alternatives à des situations conflictuelles.</p>
+        </div>
+        <div class="ib">
+          <h4>Besoin client</h4>
+          <ul class="items items-mar" style="margin-top:.3em;">
+            <li>Présenter les spectacles, l'équipe, l'association</li>
+            <li>Publier des actualités &amp; événements</li>
+            <li>Formulaire de contact &amp; prise de RDV</li>
+            <li>Site responsive, accessible, bien référencé</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-44" style="display:flex; align-items:center; justify-content:center;">
+        <img src="assets/brief_mar.png" style="width:100%; border-radius:8px; box-shadow:0 4px 24px rgba(0,0,0,.18); object-fit:contain; max-height:56vh;">
+      </div>
+    </div>
+    <div class="deco-num deco-num-mar">MAR</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       06 · IDENTITÉ VISUELLE MAR
+  ══════════════════════════════════════════ -->
+  <section class="slide bg-mar" data-title="Identité visuelle — MAR">
+    <div class="stripe stripe-l stripe-mar"></div>
+    <span class="kicker kicker-mar">Projet 01 · Association MAR</span>
+    <h2>Identité visuelle<br><em>— chaleur &amp; théâtre</em></h2>
+    <div class="sep sep-mar"></div>
+    <div class="row top" style="margin-top:1.4em; gap:4%;">
+      <div class="col">
+        <div class="ib">
+          <h4>Palette</h4>
+          <div style="display:flex; gap:.7em; margin-top:.7em; flex-wrap:wrap;">
+            <div style="text-align:center;">
+              <div style="width:48px; height:48px; border-radius:7px; background:#C8392A; border:1px solid rgba(0,0,0,.1);"></div>
+              <p style="font-size:9px; margin-top:.4em; color:var(--muted); font-family:monospace;">#C8392A</p>
+              <p style="font-size:9px; color:var(--muted);">Rouge brique</p>
+            </div>
+            <div style="text-align:center;">
+              <div style="width:48px; height:48px; border-radius:7px; background:#D4922A; border:1px solid rgba(0,0,0,.1);"></div>
+              <p style="font-size:9px; margin-top:.4em; color:var(--muted); font-family:monospace;">#D4922A</p>
+              <p style="font-size:9px; color:var(--muted);">Ambre</p>
+            </div>
+            <div style="text-align:center;">
+              <div style="width:48px; height:48px; border-radius:7px; background:#FAF8F5; border:1px solid rgba(0,0,0,.1);"></div>
+              <p style="font-size:9px; margin-top:.4em; color:var(--muted); font-family:monospace;">#FAF8F5</p>
+              <p style="font-size:9px; color:var(--muted);">Crème</p>
+            </div>
+            <div style="text-align:center;">
+              <div style="width:48px; height:48px; border-radius:7px; background:#1A1A1A; border:1px solid rgba(0,0,0,.1);"></div>
+              <p style="font-size:9px; margin-top:.4em; color:var(--muted); font-family:monospace;">#1A1A1A</p>
+              <p style="font-size:9px; color:var(--muted);">Sombre</p>
+            </div>
+          </div>
+        </div>
+        <div class="ib">
+          <h4>Typographies</h4>
+          <p><strong style="color:var(--white); font-family:'Playfair Display', serif; font-size:1.05em;">Playfair Display</strong> — titres &amp; headers</p>
+          <p style="margin-top:.25em;"><strong style="color:var(--white);">Inter</strong> — corps de texte, navigation</p>
+        </div>
+        <div class="ib">
+          <h4>Framework</h4>
+          <div class="sk-list" style="margin-top:.4em;">
+            <span class="sk sk-mar">Bootstrap 5</span>
+            <span class="sk sk-mar">Grid responsive</span>
+            <span class="sk sk-mar">Composants natifs</span>
+            <span class="sk">Vanilla JS</span>
+          </div>
+        </div>
+        <div class="ib">
+          <h4>Pourquoi ce choix ?</h4>
+          <p>Tons chauds et culturels — le rouge brique rappelle l'énergie du plateau, la crème donne un côté affiche de théâtre. Un design <em>humain et engagé</em>.</p>
+        </div>
+      </div>
+      <div class="col-44" style="display:flex; align-items:flex-start; justify-content:center;">
+        <div class="browser">
+          <div class="browser-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <div class="burl">assomar.fr</div>
+          </div>
+          <img src="assets/assomar_hero.png" style="width:100%; display:block; border-radius:0 0 4px 4px; object-fit:cover; max-height:54vh;">
+        </div>
+      </div>
+    </div>
+    <div class="deco-num deco-num-mar">VI</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       07 · STRUCTURE & SEO HTML
+  ══════════════════════════════════════════ -->
+  <section class="slide" data-title="Structure HTML & SEO — MAR">
+    <div class="stripe stripe-l stripe-mar"></div>
+    <span class="kicker kicker-mar">Projet 01 · Association MAR</span>
+    <h2>Structure &amp; SEO</h2>
+    <div class="sep sep-mar"></div>
+    <div class="row top" style="margin-top:1.4em; gap:4%;">
+      <div class="col">
+        <div class="ib">
+          <h4>Dossiers bien rangés</h4>
+          <p>Un dossier par responsabilité — thème, plugins, assets séparés. Structure WordPress standard respectée, noms explicites.</p>
+        </div>
+        <div class="ib">
+          <h4>HTML sémantique</h4>
+          <ul class="items items-mar" style="margin-top:.3em;">
+            <li><code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;footer&gt;</code> — structure de page</li>
+            <li><code>&lt;section&gt;</code>, <code>&lt;article&gt;</code> — zones de contenu</li>
+            <li><code>&lt;nav&gt;</code> — navigation accessible</li>
+            <li><code>&lt;h1&gt;</code> unique par page — hiérarchie claire</li>
+          </ul>
+        </div>
+        <div class="ib">
+          <h4>SEO &amp; méta</h4>
+          <ul class="items items-mar" style="margin-top:.3em;">
+            <li><code>&lt;title&gt;</code> unique par page via <strong>Rank Math</strong></li>
+            <li><code>meta description</code> — résumé pour Google</li>
+            <li><code>og:title</code>, <code>og:image</code> — partage réseaux sociaux</li>
+            <li><code>alt</code> renseigné sur toutes les images</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-50">
+        <div class="codewin">
+          <div class="codewin-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span style="color:var(--mar2);">front-page.php</span>
+          </div>
+<pre class="phpcode" style="font-size:clamp(9px,.88vw,12.5px);">&lt;?php <span class="fn">get_header</span>(); ?&gt;
+
+&lt;<span class="kw">main</span> id=<span class="str">"main"</span> class=<span class="str">"site-main"</span>&gt;
+
+  &lt;<span class="kw">section</span> class=<span class="str">"hero"</span>&gt;
+    &lt;<span class="kw">h1</span>&gt;&lt;?php <span class="fn">the_title</span>(); ?&gt;&lt;/<span class="kw">h1</span>&gt;
+    &lt;<span class="kw">p</span>&gt;&lt;?php <span class="fn">the_content</span>(); ?&gt;&lt;/<span class="kw">p</span>&gt;
+  &lt;/<span class="kw">section</span>&gt;
+
+  &lt;<span class="kw">section</span> class=<span class="str">"section-spectacles"</span>&gt;
+    &lt;?php <span class="fn">get_template_part</span>(<span class="str">'template-parts/spectacles'</span>); ?&gt;
+  &lt;/<span class="kw">section</span>&gt;
+
+  &lt;<span class="kw">section</span> class=<span class="str">"section-actus"</span>&gt;
+    &lt;?php <span class="fn">get_template_part</span>(<span class="str">'template-parts/actus'</span>); ?&gt;
+  &lt;/<span class="kw">section</span>&gt;
+
+&lt;/<span class="kw">main</span>&gt;
+
+&lt;?php <span class="fn">get_footer</span>(); ?&gt;</pre>
+        </div>
+      </div>
+    </div>
+    <div class="deco-num">07</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       08 · THÈME WORDPRESS MAR
+  ══════════════════════════════════════════ -->
+  <section class="slide" data-title="Thème WordPress — MAR">
+    <div class="stripe stripe-l stripe-mar"></div>
+    <span class="kicker kicker-mar">Projet 01 · Association MAR</span>
+    <h2>Thème WordPress</h2>
+    <div class="sep sep-mar"></div>
+    <div class="row top" style="margin-top:1.4em; gap:4%;">
+      <div class="col">
+        <div class="ib">
+          <h4>Architecture du thème</h4>
+          <ul class="items items-mar" style="margin-top:.3em;">
+            <li><code>functions.php</code> — enqueue, hooks globaux, ACF</li>
+            <li><code>header.php</code> / <code>footer.php</code> — structure partagée</li>
+            <li><code>front-page.php</code> — page d'accueil sur mesure</li>
+            <li><code>archive-mar_spectacle.php</code> — liste des spectacles</li>
+            <li><code>page-contact.php</code> — formulaire via shortcode</li>
+            <li><code>page-equipe.php</code> — présentation de l'équipe</li>
+          </ul>
+        </div>
+        <div class="ib">
+          <h4>Custom Post Types</h4>
+          <div class="tags">
+            <span class="tag tag-mar">mar_spectacle</span>
+            <span class="tag tag-mar">mar_actu</span>
+            <span class="tag tag-mar">mar_troupe</span>
+          </div>
+        </div>
+        <div class="ib">
+          <h4>Librairies &amp; plugins</h4>
+          <div class="sk-list">
+            <span class="sk sk-mar">Bootstrap 5</span>
+            <span class="sk sk-mar">Bootstrap Icons</span>
+            <span class="sk sk-mar">ACF</span>
+            <span class="sk sk-mar">Rank Math SEO</span>
+            <span class="sk sk-w">WPvivid</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-44">
+        <div class="codewin">
+          <div class="codewin-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span style="color:var(--mar2);">mar-theme/ — VS Code</span>
+          </div>
+          <img src="assets/themeworpressmar.png" style="width:100%; display:block; border-radius:0 0 4px 4px; object-fit:contain; object-position:top;">
+        </div>
+      </div>
+    </div>
+    <div class="deco-num">08</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       09 · PLUGIN CONTACT — LE FLOW
+  ══════════════════════════════════════════ -->
+  <section class="slide left-align" data-title="Plugin Contact MAR — le flow">
+    <div class="stripe stripe-l stripe-mar"></div>
+    <span class="kicker kicker-mar">Projet 01 · Plugin MAR Contact</span>
+    <h2>Formulaire de contact<br><em>— ce qui se passe derrière</em></h2>
+    <div class="sep sep-mar"></div>
+    <div class="row top" style="margin-top:1.2em; gap:3%;">
+      <div class="col-38">
+        <div class="tl">
+          <div class="tl-i">
+            <div class="tl-d tl-d-mar"></div>
+            <div class="tl-t"><h4>Soumission POST</h4></div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d tl-d-mar"></div>
+            <div class="tl-t"><h4>Vérification nonce CSRF</h4></div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d tl-d-mar"></div>
+            <div class="tl-t"><h4>Sanitisation des champs</h4></div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d"></div>
+            <div class="tl-t"><h4>wp_mail() + redirection</h4></div>
+          </div>
+        </div>
+      </div>
+      <div class="col" style="display:flex; flex-direction:column; gap:.5em;">
+
+        <div class="codewin">
+          <div class="codewin-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span style="color:var(--mar2);">① Nonce CSRF</span>
+          </div>
+<pre class="phpcode" style="font-size:clamp(9.5px,.9vw,13px);"><span class="kw">if</span> (!<span class="fn">wp_verify_nonce</span>(<span class="var">$_POST</span>[<span class="str">'mar_contact_nonce'</span>], <span class="str">'mar_contact_send'</span>))
+    <span class="fn">wp_die</span>(<span class="str">'Requête invalide.'</span>);</pre>
+        </div>
+
+        <div class="codewin">
+          <div class="codewin-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span style="color:var(--mar2);">② Sanitisation</span>
+          </div>
+<pre class="phpcode" style="font-size:clamp(9.5px,.9vw,13px);"><span class="var">$nom</span>     = <span class="fn">sanitize_text_field</span>(<span class="var">$_POST</span>[<span class="str">'nom'</span>]     ?? <span class="str">''</span>);
+<span class="var">$email</span>   = <span class="fn">sanitize_email</span>(<span class="var">$_POST</span>[<span class="str">'email'</span>]   ?? <span class="str">''</span>);
+<span class="var">$message</span> = <span class="fn">sanitize_textarea_field</span>(<span class="var">$_POST</span>[<span class="str">'message'</span>] ?? <span class="str">''</span>);</pre>
+        </div>
+
+        <div class="codewin">
+          <div class="codewin-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span style="color:var(--mar2);">③ Validation + envoi</span>
+          </div>
+<pre class="phpcode" style="font-size:clamp(9.5px,.9vw,13px);"><span class="kw">if</span> (!<span class="var">$nom</span> || !<span class="fn">is_email</span>(<span class="var">$email</span>) || !<span class="var">$message</span>) { <span class="fn">wp_redirect</span>(...); <span class="kw">exit</span>; }
+
+<span class="var">$sent</span> = <span class="fn">wp_mail</span>(<span class="cn">MAR_CONTACT_EMAIL</span>, <span class="str">'Nouveau message — MAR'</span>, <span class="var">$body</span>);
+<span class="fn">wp_redirect</span>(<span class="fn">add_query_arg</span>(<span class="str">'contact_sent'</span>, <span class="var">$sent</span> ? <span class="str">'1'</span> : <span class="str">'error'</span>, <span class="fn">get_permalink</span>()));
+<span class="kw">exit</span>;</pre>
+        </div>
+
+      </div>
+    </div>
+    <div class="deco-num">09</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       10 · PLUGIN SPECTACLES — LE FLOW
+  ══════════════════════════════════════════ -->
+  <section class="slide left-align" data-title="Plugin Spectacles MAR — le flow">
+    <div class="stripe stripe-l stripe-mar"></div>
+    <span class="kicker kicker-mar">Projet 01 · Plugin MAR Spectacles</span>
+    <h2>Custom Post Type<br><em>— enregistrement &amp; sauvegarde</em></h2>
+    <div class="sep sep-mar"></div>
+    <div class="row top" style="margin-top:1.2em; gap:3%;">
+      <div class="col" style="display:flex; flex-direction:column; gap:.5em;">
+
+        <div class="codewin">
+          <div class="codewin-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span style="color:var(--mar2);">① Hooks — __construct()</span>
+          </div>
+<pre class="phpcode" style="font-size:clamp(9.5px,.9vw,13px);"><span class="fn">add_action</span>(<span class="str">'init'</span>,           [<span class="var">$this</span>, <span class="str">'register_post_type'</span>]);
+<span class="fn">add_action</span>(<span class="str">'init'</span>,           [<span class="var">$this</span>, <span class="str">'register_taxonomy'</span>]);
+<span class="fn">add_action</span>(<span class="str">'add_meta_boxes'</span>, [<span class="var">$this</span>, <span class="str">'register_meta_boxes'</span>]);
+<span class="fn">add_action</span>(<span class="str">'save_post'</span>,       [<span class="var">$this</span>, <span class="str">'save_meta_boxes'</span>]);</pre>
+        </div>
+
+        <div class="codewin">
+          <div class="codewin-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span style="color:var(--mar2);">② Pattern sécurité — save_meta_boxes()</span>
+          </div>
+<pre class="phpcode" style="font-size:clamp(9.5px,.9vw,13px);"><span class="kw">if</span> (!<span class="fn">wp_verify_nonce</span>(<span class="var">$_POST</span>[<span class="str">'mar_spectacle_meta_nonce'</span>], <span class="str">'...'</span>)) <span class="kw">return</span>;
+<span class="kw">if</span> (<span class="fn">defined</span>(<span class="str">'DOING_AUTOSAVE'</span>) && <span class="cn">DOING_AUTOSAVE</span>)              <span class="kw">return</span>;
+<span class="kw">if</span> (!<span class="fn">current_user_can</span>(<span class="str">'edit_post'</span>, <span class="var">$post_id</span>))                   <span class="kw">return</span>;</pre>
+        </div>
+
+        <div class="codewin">
+          <div class="codewin-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span style="color:var(--mar2);">③ Sanitisation + save en boucle</span>
+          </div>
+<pre class="phpcode" style="font-size:clamp(9.5px,.9vw,13px);"><span class="var">$fields</span> = [
+    <span class="str">'_mar_theme'</span>    => <span class="fn">sanitize_text_field</span>(<span class="var">$_POST</span>[<span class="str">'mar_theme'</span>]   ?? <span class="str">''</span>),
+    <span class="str">'_mar_duration'</span> => <span class="fn">sanitize_text_field</span>(<span class="var">$_POST</span>[<span class="str">'mar_duration'</span>] ?? <span class="str">''</span>),
+];
+<span class="kw">foreach</span> (<span class="var">$fields</span> <span class="kw">as</span> <span class="var">$key</span> => <span class="var">$val</span>)
+    <span class="var">$val</span> ? <span class="fn">update_post_meta</span>(<span class="var">$post_id</span>, <span class="var">$key</span>, <span class="var">$val</span>) : <span class="fn">delete_post_meta</span>(<span class="var">$post_id</span>, <span class="var">$key</span>);</pre>
+        </div>
+
+      </div>
+      <div class="col-38">
+        <div class="ib">
+          <h4>CPT <code>mar_spectacle</code></h4>
+          <p>Chaque spectacle : thématique, résumé, scénarios, durée, public cible, questions clés.</p>
+        </div>
+        <div class="ib">
+          <h4>Taxonomie liée</h4>
+          <p><code>mar_spectacle_category</code> — hiérarchique, filtre dans l'admin.</p>
+        </div>
+        <div class="ib">
+          <h4>Le pattern sécurité</h4>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:.4em; margin-top:.65em;">
+            <code style="padding:.3em .6em; background:rgba(200,57,42,.1); border:1px solid rgba(200,57,42,.28); border-radius:20px; color:var(--mar2); font-size:clamp(9px,.78vw,11px);">nonce</code>
+            <span style="color:var(--muted);">→</span>
+            <code style="padding:.3em .6em; background:rgba(200,57,42,.1); border:1px solid rgba(200,57,42,.28); border-radius:20px; color:var(--mar2); font-size:clamp(9px,.78vw,11px);">AUTOSAVE</code>
+            <span style="color:var(--muted);">→</span>
+            <code style="padding:.3em .6em; background:rgba(200,57,42,.1); border:1px solid rgba(200,57,42,.28); border-radius:20px; color:var(--mar2); font-size:clamp(9px,.78vw,11px);">can_edit</code>
+            <span style="color:var(--muted);">→</span>
+            <code style="padding:.3em .6em; background:rgba(200,57,42,.1); border:1px solid rgba(200,57,42,.28); border-radius:20px; color:var(--mar2); font-size:clamp(9px,.78vw,11px);">sanitize</code>
+            <span style="color:var(--muted);">→</span>
+            <code style="padding:.3em .6em; background:rgba(200,57,42,.1); border:1px solid rgba(200,57,42,.28); border-radius:20px; color:var(--mar2); font-size:clamp(9px,.78vw,11px);">post_meta</code>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="deco-num">10</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       11 · MIGRATION WPVIVID — MAR
+  ══════════════════════════════════════════ -->
+  <section class="slide" data-title="Migration WPvivid — MAR">
+    <div class="stripe stripe-l stripe-mar"></div>
+    <span class="kicker kicker-mar">Projet 01 · Association MAR</span>
+    <h2>Migration<br><em>Local → Production</em></h2>
+    <div class="sep sep-mar"></div>
+    <div class="row" style="margin-top:1.4em; gap:4%; align-items:center;">
+      <div class="col">
+        <div class="tl">
+          <div class="tl-i">
+            <div class="tl-d tl-d-mar"></div>
+            <div class="tl-t">
+              <h4>01 · Développement local sur MAMP</h4>
+              <p>Thème + plugins développés sur <code>localhost/MAR</code>. Base MySQL gérée via phpMyAdmin.</p>
+            </div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d tl-d-mar"></div>
+            <div class="tl-t">
+              <h4>02 · Backup WPvivid complet</h4>
+              <p>Export depuis l'admin WP local : <strong>fichiers + base de données</strong> dans une archive unique.</p>
+            </div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d tl-d-mar"></div>
+            <div class="tl-t">
+              <h4>03 · Upload sur l'hébergeur</h4>
+              <p>WP installé en production, archive WPvivid uploadée depuis l'interface admin distante.</p>
+            </div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d"></div>
+            <div class="tl-t">
+              <h4>04 · Restore &amp; vérifications</h4>
+              <p>WPvivid remplace tout. Vérification : URLs, permaliens (<em>Enregistrer</em>), formulaires, SMTP, SSL.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-44">
+        <div class="cap">
+          <img src="assets/interface_vivid.png" style="width:100%; display:block; border-radius:4px; object-fit:contain; max-height:42vh;">
+        </div>
+      </div>
+    </div>
+    <div class="deco-num">11</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       12 · RÉSULTAT MAR
+  ══════════════════════════════════════════ -->
+  <section class="slide bg-mar" data-title="Résultat — Association MAR">
+    <div class="stripe stripe-t stripe-mar"></div>
+    <span class="kicker kicker-mar">Projet 01 · Résultat</span>
+    <h2>Site Association MAR<br><em>— en ligne</em></h2>
+    <div class="sep sep-mar"></div>
+    <div class="row top" style="margin-top:1.2em; gap:3%;">
+      <div class="col">
+        <div class="browser">
+          <div class="browser-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <div class="burl">assomar.fr</div>
+          </div>
+          <img src="assets/assomar_hero.png" style="width:100%; display:block; border-radius:0 0 4px 4px; object-fit:cover; max-height:44vh;">
+        </div>
+      </div>
+      <div class="col-38">
+        <div style="display:flex; gap:.75em; justify-content:center; margin-bottom:1em;">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <img src="assets/assomarmobile.png" style="width:100%; display:block; object-fit:cover; border-radius:0 0 18px 18px; max-height:44vh;">
+          </div>
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <img src="assets/assomarmobile_menu.png" style="width:100%; display:block; object-fit:cover; border-radius:0 0 18px 18px; max-height:44vh;">
+          </div>
+        </div>
+        <div class="g2" style="gap:.6em;">
+          <div class="big-stat">
+            <span class="big-n" style="font-size:clamp(26px,2.8vw,42px);">4</span>
+            <span class="big-l">CPTs créés</span>
+          </div>
+          <div class="big-stat">
+            <span class="big-n" style="font-size:clamp(26px,2.8vw,42px);">3</span>
+            <span class="big-l">Plugins PHP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="deco-num deco-num-mar">MAR</div>
+  </section>
+
+  <!-- ════════════════════════════════════
+       ── PARTENAIRES D'AFFAIRES ──
+  ════════════════════════════════════ -->
+
+  <!-- ══════════════════════════════════════════
+       — TRANSITION PROJET 02 —
+  ══════════════════════════════════════════ -->
+  <section class="slide center bg-gold" data-title="Projet 02 — Club Partenaires d'Affaires">
+    <div class="stripe stripe-t stripe-gold"></div>
+    <span class="kicker kicker-gold">Stage DWWM · 2024 – 2025</span>
+    <div style="display:flex; align-items:baseline; gap:.3em; justify-content:center; line-height:1;">
+      <span style="font-family:'Playfair Display',serif; font-weight:900; font-size:clamp(18px,2.2vw,32px); color:var(--gold2); align-self:center; padding-bottom:.15em;">Projet</span>
+      <span style="font-family:'Playfair Display',serif; font-weight:900; font-style:italic; font-size:clamp(100px,18vw,220px); color:var(--gold2); letter-spacing:-.04em; opacity:.9;">02</span>
+    </div>
+    <h1 style="font-size:clamp(28px,4vw,62px); margin-top:-.1em; letter-spacing:-.02em;">Club Partenaires <em>d'Affaires</em></h1>
+    <div class="sep sep-gold" style="margin:.9em auto 1em;"></div>
+    <p class="lead" style="font-size:clamp(13px,1.2vw,18px);">Networking professionnel &nbsp;·&nbsp; Besançon &nbsp;·&nbsp; <span style="color:var(--gold2);">partenairesdaffaires.fr</span></p>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       13 · BRIEF PARTENAIRES
+  ══════════════════════════════════════════ -->
+  <section class="slide bg-gold" data-title="Brief client — Partenaires d'Affaires">
+    <div class="stripe stripe-t stripe-gold"></div>
+    <span class="kicker kicker-gold">Projet 02 · Club Partenaires d'Affaires</span>
+    <h2>Brief client</h2>
+    <div class="sep sep-gold"></div>
+    <div class="row top" style="margin-top:1.4em; gap:4%;">
+      <div class="col">
+        <div class="ib">
+          <h4>Le club</h4>
+          <p><strong style="color:var(--gold2);">16 entrepreneurs</strong> de Besançon &amp; du Doubs — networking professionnel en Franche-Comté. Règle d'or : <em>une seule entreprise par métier</em>, pour des échanges sans concurrence directe.</p>
+        </div>
+        <div class="ib">
+          <h4>Trois piliers</h4>
+          <div style="display:flex; gap:.6em; margin-top:.5em; flex-wrap:wrap;">
+            <div style="padding:.45em .9em; border:1px solid rgba(201,168,76,.25); border-radius:6px; background:rgba(201,168,76,.06);">
+              <span style="font-size:clamp(9px,.78vw,11px); color:var(--gold2); font-weight:600; letter-spacing:.05em;">Réseau</span>
+            </div>
+            <div style="padding:.45em .9em; border:1px solid rgba(201,168,76,.25); border-radius:6px; background:rgba(201,168,76,.06);">
+              <span style="font-size:clamp(9px,.78vw,11px); color:var(--gold2); font-weight:600; letter-spacing:.05em;">Opportunités</span>
+            </div>
+            <div style="padding:.45em .9em; border:1px solid rgba(201,168,76,.25); border-radius:6px; background:rgba(201,168,76,.06);">
+              <span style="font-size:clamp(9px,.78vw,11px); color:var(--gold2); font-weight:600; letter-spacing:.05em;">Convivialité</span>
+            </div>
+          </div>
+        </div>
+        <div class="ib">
+          <h4>Besoin client</h4>
+          <ul class="items items-gold" style="margin-top:.3em;">
+            <li>Site vitrine premium à l'image du club</li>
+            <li>Publication d'actualités &amp; événements</li>
+            <li>Intégration de vidéos portrait 9:16</li>
+            <li>Formulaire de contact &amp; adhésion</li>
+          </ul>
+        </div>
+        <div class="ib">
+          <h4>Contrainte</h4>
+          <p>Image <strong style="color:var(--gold2);">haut de gamme</strong> — le design devait inspirer confiance et exclusivité, cohérent avec le positionnement du club.</p>
+        </div>
+      </div>
+      <div class="col-44">
+        <h4 style="color:var(--gold2); margin-bottom:.6em; font-size:clamp(10px,.9vw,13px);">16 membres · secteurs variés</h4>
+        <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:.38em;">
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">LJ</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">BNP</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">SC</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">Tradecom</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">SV</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">Invest Cap</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">AM</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">Le Bureau</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">AJ</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">Agence N8</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">SM</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">LSMB</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">SP</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">Accentcom</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">EB</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">Soteira</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">RK</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">Envol</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">MF</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">Notaire</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">LH</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">Henriet</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.07); border:1px solid rgba(201,168,76,.18); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:var(--gold2);">BC</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em;">EGS</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.04); border:1px solid rgba(201,168,76,.1); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:rgba(201,168,76,.35);">AD</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em; opacity:.5;">MB2</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.04); border:1px solid rgba(201,168,76,.1); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:rgba(201,168,76,.35);">ÉB</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em; opacity:.5;">—</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.04); border:1px solid rgba(201,168,76,.1); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:rgba(201,168,76,.35);">MB</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em; opacity:.5;">—</div>
+          </div>
+          <div style="padding:.5em .3em; background:rgba(201,168,76,.04); border:1px solid rgba(201,168,76,.1); border-radius:5px; text-align:center;">
+            <div style="font-size:clamp(10px,.9vw,13px); font-weight:700; color:rgba(201,168,76,.35);">CP</div>
+            <div style="font-size:clamp(7px,.6vw,9px); color:var(--muted); margin-top:.15em; opacity:.5;">ERB</div>
+          </div>
+        </div>
+        <p style="font-size:clamp(8px,.7vw,10px); color:var(--muted); margin-top:.55em; text-align:right; letter-spacing:.05em;">Une place par métier — si la vôtre est libre, elle vous attend.</p>
+      </div>
+    </div>
+    <div class="deco-num deco-num-gold">PA</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       14 · IDENTITÉ VISUELLE PA
+  ══════════════════════════════════════════ -->
+  <section class="slide bg-gold" data-title="Identité visuelle — Partenaires">
+    <div class="stripe stripe-l stripe-gold"></div>
+    <span class="kicker kicker-gold">Projet 02 · Club Partenaires d'Affaires</span>
+    <h2>Identité visuelle<br><em>— un choix personnel</em></h2>
+    <div class="sep sep-gold"></div>
+    <div class="row top" style="margin-top:1.4em; gap:4%;">
+      <div class="col">
+        <div class="ib">
+          <h4>Palette</h4>
+          <div style="display:flex; gap:.7em; margin-top:.7em; flex-wrap:wrap;">
+            <div style="text-align:center;">
+              <div style="width:48px; height:48px; border-radius:7px; background:#0D0C0A; border:1px solid rgba(201,168,76,.3);"></div>
+              <p style="font-size:9px; margin-top:.4em; color:var(--muted); font-family:monospace;">#0D0C0A</p>
+              <p style="font-size:9px; color:var(--muted);">Encre</p>
+            </div>
+            <div style="text-align:center;">
+              <div style="width:48px; height:48px; border-radius:7px; background:#C9A84C; border:1px solid rgba(201,168,76,.3);"></div>
+              <p style="font-size:9px; margin-top:.4em; color:var(--muted); font-family:monospace;">#C9A84C</p>
+              <p style="font-size:9px; color:var(--muted);">Gold</p>
+            </div>
+            <div style="text-align:center;">
+              <div style="width:48px; height:48px; border-radius:7px; background:#F3EDE6; border:1px solid rgba(201,168,76,.3);"></div>
+              <p style="font-size:9px; margin-top:.4em; color:var(--muted); font-family:monospace;">#F3EDE6</p>
+              <p style="font-size:9px; color:var(--muted);">Crème</p>
+            </div>
+          </div>
+        </div>
+        <div class="ib">
+          <h4>Typographies</h4>
+          <p><strong style="color:var(--gold2); font-family:'Playfair Display', serif; font-size:1.05em; font-style:italic;">Playfair Display</strong> — titres élégants</p>
+          <p style="margin-top:.25em;"><strong style="color:var(--white);">Inter</strong> — corps de texte, data</p>
+        </div>
+        <div class="ib">
+          <h4>Animations CSS pures</h4>
+          <p>Fond généré entièrement en CSS — aucune image de background. Orbes floutés animés (<code>hero-orb</code>), grille de points (<code>hero-grid</code>), lignes diagonales (<code>hero-line</code>).</p>
+        </div>
+        <div class="ib">
+          <h4>JS maison</h4>
+          <div class="sk-list" style="margin-top:.4em;">
+            <span class="sk sk-gold">cursor.js</span>
+            <span class="sk sk-gold">animations.js</span>
+            <span class="sk sk-gold">scroll.js</span>
+            <span class="sk sk-gold">filter.js</span>
+            <span class="sk">navbar.js</span>
+            <span class="sk">form.js</span>
+          </div>
+        </div>
+        <div class="ib">
+          <h4>Pourquoi ce choix ?</h4>
+          <p>Inspiré du logo existant (or sur fond sombre). Fond noir, or omniprésent, Playfair Display. Un design <em>cohérent et assumé</em>.</p>
+        </div>
+      </div>
+      <div class="col-44" style="display:flex; align-items:flex-start; justify-content:center;">
+        <div class="browser">
+          <div class="browser-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <div class="burl">partenairesdaffaires.fr</div>
+          </div>
+          <img src="assets/identitevisuel_PA.png" style="width:100%; display:block; border-radius:0 0 4px 4px; object-fit:contain; object-position:top;">
+        </div>
+      </div>
+    </div>
+    <div class="deco-num deco-num-gold">VI</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       15 · THÈME WP + PLUGIN ACTUALITÉS
+  ══════════════════════════════════════════ -->
+  <section class="slide left-align" data-title="Thème WP + Plugin Actualités — Partenaires">
+    <div class="stripe stripe-l stripe-gold"></div>
+    <span class="kicker kicker-gold">Projet 02 · Club Partenaires d'Affaires</span>
+    <h2>Thème &amp; plugin actualités<br><em>— ce qui se passe derrière</em></h2>
+    <div class="sep sep-gold"></div>
+    <div class="row top" style="margin-top:1.2em; gap:3%;">
+      <div class="col" style="display:flex; flex-direction:column; gap:.5em;">
+
+        <div class="codewin">
+          <div class="codewin-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span style="color:var(--gold2);">① Récup de la vidéo depuis la médiathèque</span>
+          </div>
+<pre class="phpcode" style="font-size:clamp(9.5px,.9vw,13px);"><span class="kw">function</span> <span class="fn">pa_render_media</span>(<span class="var">$post_id</span>) {
+    <span class="var">$video_url</span> = <span class="fn">wp_get_attachment_url</span>(
+        (<span class="kw">int</span>) <span class="fn">get_post_meta</span>(<span class="var">$post_id</span>, <span class="str">'_pa_video_id'</span>, <span class="num">true</span>)
+    );</pre>
+        </div>
+
+        <div class="codewin">
+          <div class="codewin-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span style="color:var(--gold2);">② Affichage vidéo 9:16 avec overlay play</span>
+          </div>
+<pre class="phpcode" style="font-size:clamp(9.5px,.9vw,13px);">    <span class="kw">if</span> (<span class="var">$video_url</span>) {
+        <span class="kw">echo</span> <span class="str">'&lt;div style="aspect-ratio:9/16; position:relative;"&gt;
+            &lt;video src="'</span> . <span class="fn">esc_url</span>(<span class="var">$video_url</span>) . <span class="str">'#t=0.001"&gt;&lt;/video&gt;
+            &lt;div class="actu-play-overlay"&gt;&#9654;&lt;/div&gt;
+        &lt;/div&gt;'</span>;</pre>
+        </div>
+
+        <div class="codewin">
+          <div class="codewin-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span style="color:var(--gold2);">③ Fallback — image mise en avant (même ratio)</span>
+          </div>
+<pre class="phpcode" style="font-size:clamp(9.5px,.9vw,13px);">    } <span class="kw">elseif</span> (<span class="fn">has_post_thumbnail</span>(<span class="var">$post_id</span>)) {
+        <span class="kw">echo</span> <span class="fn">get_the_post_thumbnail</span>(<span class="var">$post_id</span>, <span class="str">'large'</span>);
+    }
+}</pre>
+        </div>
+
+      </div>
+      <div class="col-38">
+        <div class="ib">
+          <h4>Champs du CPT <code>actualite</code></h4>
+          <ul class="items items-gold" style="margin-top:.3em;">
+            <li>Titre + contenu (WP natif)</li>
+            <li>Image mise en avant</li>
+            <li>Tag prédéfini (méta custom)</li>
+            <li>Date de l'événement</li>
+            <li>Vidéo portrait 9:16 (Media Library)</li>
+          </ul>
+        </div>
+        <div class="ib" style="margin-top:.7em;">
+          <h4>Tags disponibles</h4>
+          <div class="tags" style="margin-top:.4em;">
+            <span class="tag tag-gold">Événement</span>
+            <span class="tag tag-gold">Portrait</span>
+            <span class="tag tag-gold">Afterwork</span>
+            <span class="tag tag-n">Annonce</span>
+            <span class="tag tag-n">Formation</span>
+            <span class="tag tag-n">Déjeuner</span>
+            <span class="tag tag-n">Visite</span>
+            <span class="tag tag-n">Partenariat</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="deco-num deco-num-gold">15</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       16 · MIGRATION WPVIVID — PA
+  ══════════════════════════════════════════ -->
+  <section class="slide" data-title="Migration WPvivid — Partenaires">
+    <div class="stripe stripe-l stripe-gold"></div>
+    <span class="kicker kicker-gold">Projet 02 · Club Partenaires d'Affaires</span>
+    <h2>Migration<br><em>Local → Production</em></h2>
+    <div class="sep sep-gold"></div>
+    <div class="row top" style="margin-top:1.4em; gap:4%;">
+      <div class="col">
+        <div class="tl">
+          <div class="tl-i">
+            <div class="tl-d tl-d-gold"></div>
+            <div class="tl-t">
+              <h4>Même workflow que MAR</h4>
+              <p>Développement sur MAMP local → backup WPvivid (fichiers + DB) → upload sur hébergeur → restore.</p>
+            </div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d tl-d-gold"></div>
+            <div class="tl-t">
+              <h4>Particularité : vidéos portrait</h4>
+              <p>Les vidéos 9:16 de la Media Library sont incluses dans le backup — migration transparente sans manipulation FTP manuelle.</p>
+            </div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d tl-d-gold"></div>
+            <div class="tl-t">
+              <h4>Mise à jour des permaliens</h4>
+              <p>Après restore : <code>Réglages → Permaliens → Enregistrer</code> pour régénérer les règles de réécriture.</p>
+            </div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-d"></div>
+            <div class="tl-t">
+              <h4>Tests post-migration</h4>
+              <p>Formulaire de contact, médias, CPT, SMTP, certificat SSL, liens internes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-44">
+        <div class="cap">
+          <img src="assets/interface_vivid.png" style="width:100%; display:block; border-radius:4px; object-fit:contain;">
+        </div>
+      </div>
+    </div>
+    <div class="deco-num deco-num-gold">16</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       17 · RÉSULTAT PA
+  ══════════════════════════════════════════ -->
+  <section class="slide bg-gold" data-title="Résultat — Partenaires d'Affaires">
+    <div class="stripe stripe-t stripe-gold"></div>
+    <span class="kicker kicker-gold">Projet 02 · Résultat</span>
+    <h2>Club Partenaires d'Affaires<br><em>— en ligne</em></h2>
+    <div class="sep sep-gold"></div>
+    <div class="row top" style="margin-top:1.2em; gap:3%;">
+      <div class="col">
+        <div class="browser" style="margin-bottom:.8em;">
+          <div class="browser-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <div class="burl">partenairesdaffaires.fr</div>
+          </div>
+          <img src="assets/prototype_github_PA.png" style="width:100%; display:block; border-radius:0 0 4px 4px; object-fit:cover; max-height:28vh;">
+        </div>
+        <div class="row" style="gap:.7em;">
+          <div class="cap col">
+            <img src="assets/nosderrniereactu_PA_acceuil.png" style="width:100%; display:block; border-radius:4px; object-fit:contain; max-height:16vh;">
+          </div>
+          <div class="cap col">
+            <img src="assets/nosderrniereactu_PA_actupage.png" style="width:100%; display:block; border-radius:4px; object-fit:contain; max-height:16vh;">
+          </div>
+        </div>
+      </div>
+      <div class="col-38" style="display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1em;">
+        <div class="g2" style="gap:.6em; width:100%;">
+          <div class="big-stat">
+            <span class="big-n" style="font-size:clamp(26px,2.8vw,42px); color:var(--gold2);">1</span>
+            <span class="big-l">CPT sur mesure</span>
+          </div>
+          <div class="big-stat">
+            <span class="big-n" style="font-size:clamp(26px,2.8vw,42px); color:var(--gold2);">9:16</span>
+            <span class="big-l">Vidéos portrait</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="deco-num deco-num-gold">PA</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       — CHIFFRES CLÉS —
+  ══════════════════════════════════════════ -->
+  <section class="slide center" data-title="En chiffres">
+    <span class="kicker">2 mois · 2 projets · en chiffres</span>
+    <h2>Ce qui a été livré</h2>
+    <div class="sep"></div>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:1.4em 2em; margin-top:1.6em; width:100%;">
+
+      <div style="text-align:center;">
+        <div class="big-n" style="font-size:clamp(48px,6.5vw,88px);">2</div>
+        <div class="big-l" style="margin-top:.3em;">Sites en production</div>
+        <p style="font-size:clamp(9px,.78vw,11px); color:var(--muted); margin-top:.3em;">assomar.fr · partenairesdaffaires.fr</p>
+      </div>
+
+      <div style="text-align:center;">
+        <div class="big-n" style="font-size:clamp(48px,6.5vw,88px); color:var(--mar2);">4</div>
+        <div class="big-l" style="margin-top:.3em;">Plugins PHP</div>
+        <p style="font-size:clamp(9px,.78vw,11px); color:var(--muted); margin-top:.3em;">Contact · Spectacles · Troupe · Actus</p>
+      </div>
+
+      <div style="text-align:center;">
+        <div class="big-n" style="font-size:clamp(48px,6.5vw,88px); color:var(--gold2);">5</div>
+        <div class="big-l" style="margin-top:.3em;">Custom Post Types</div>
+        <p style="font-size:clamp(9px,.78vw,11px); color:var(--muted); margin-top:.3em;">4 pour MAR · 1 pour Partenaires</p>
+      </div>
+
+      <div style="text-align:center;">
+        <div class="big-n" style="font-size:clamp(48px,6.5vw,88px);">2</div>
+        <div class="big-l" style="margin-top:.3em;">Templates PHP</div>
+        <p style="font-size:clamp(9px,.78vw,11px); color:var(--muted); margin-top:.3em;">Thème MAR · Partenaires d'Affaires</p>
+      </div>
+
+      <div style="text-align:center;">
+        <div class="big-n" style="font-size:clamp(48px,6.5vw,88px); color:var(--mar2);">~20</div>
+        <div class="big-l" style="margin-top:.3em;">Migrations WPvivid</div>
+        <p style="font-size:clamp(9px,.78vw,11px); color:var(--muted); margin-top:.3em;">Local MAMP → hébergeur production</p>
+      </div>
+
+      <div style="text-align:center;">
+        <div class="big-n" style="font-size:clamp(48px,6.5vw,88px); color:var(--gold2); font-style:italic;">∞</div>
+        <div class="big-l" style="margin-top:.3em;">Commits GitHub</div>
+        <p style="font-size:clamp(9px,.78vw,11px); color:var(--muted); margin-top:.3em;">Prototypes statiques + versionning</p>
+      </div>
+
+    </div>
+    <div class="deco-num" style="font-style:italic;">Σ</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       — TRANSITION BILAN —
+  ══════════════════════════════════════════ -->
+  <section class="slide center" data-title="Bilan">
+    <div class="stripe stripe-t stripe-gold"></div>
+    <span class="kicker kicker-gold">Pour conclure</span>
+    <h1 style="font-size:clamp(72px,11vw,150px); letter-spacing:-.03em;">Bilan.</h1>
+    <div class="sep sep-gold" style="margin:.9em auto 1em;"></div>
+    <p class="lead" style="max-width:520px;">Retours sur 2 mois de projets réels —<br>du code qui tourne en production.</p>
+    <div class="deco-num deco-num-gold" style="font-style:italic;">B</div>
+  </section>
+
+  <!-- ════════════════════════════════════
+       ── BILAN ──
+  ════════════════════════════════════ -->
+
+  <!-- ══════════════════════════════════════════
+       18 · COMPARATIF
+  ══════════════════════════════════════════ -->
+  <section class="slide center" data-title="Comparatif — MAR vs Partenaires">
+    <span class="kicker">Bilan</span>
+    <h2>Comparatif des deux projets</h2>
+    <div class="sep"></div>
+    <div style="margin-top:1.2em; width:100%; text-align:left;">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th>Critère</th>
+            <th style="color:var(--mar2);">Association MAR</th>
+            <th style="color:var(--gold2);">Partenaires d'Affaires</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Secteur</td>
+            <td>Associatif / Culturel</td>
+            <td>Networking professionnel</td>
+          </tr>
+          <tr>
+            <td>Design</td>
+            <td><span class="cm">Rouge brique · Crème · Bootstrap 5</span></td>
+            <td><span class="cg">Noir · Gold · Playfair Display</span></td>
+          </tr>
+          <tr>
+            <td>Custom Post Types</td>
+            <td>4 — spectacle, actu, troupe</td>
+            <td>1 — actualite (tag, date, vidéo)</td>
+          </tr>
+          <tr>
+            <td>Plugins développés</td>
+            <td>3 — Contact, Spectacles, Troupe</td>
+            <td>1 — Partenaires Actus</td>
+          </tr>
+          <tr>
+            <td>Médias spéciaux</td>
+            <td>Photos équipe, affiches spectacles</td>
+            <td>Vidéos portrait 9:16 (Media Library)</td>
+          </tr>
+          <tr>
+            <td>SEO</td>
+            <td>Rank Math + sémantique HTML</td>
+            <td>Rank Math + og:image + og:title</td>
+          </tr>
+          <tr>
+            <td>Migration</td>
+            <td colspan="2" style="text-align:center; color:var(--muted);">WPvivid · MAMP local → Hébergeur production</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="deco-num">18</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       20 · CE QUE J'EN RETIENS
+  ══════════════════════════════════════════ -->
+  <section class="slide" data-title="Ce que j'en retiens">
+    <div class="stripe stripe-l stripe-mar"></div>
+    <span class="kicker">Bilan personnel</span>
+    <h2>Ce que j'en retiens</h2>
+    <div class="sep sep-mar"></div>
+    <div class="row top" style="margin-top:1.4em; gap:4%;">
+      <div class="col">
+        <div class="ib">
+          <h4>Ce que j'ai appris</h4>
+          <ul class="items items-mar" style="margin-top:.3em;">
+            <li>Développer pour un <strong>vrai client</strong> avec de vrais retours</li>
+            <li>Penser <strong>sécurité</strong> dès le premier <code>$_POST</code></li>
+            <li>Gérer une migration complète sans perte de données</li>
+          </ul>
+        </div>
+        <div class="ib">
+          <h4>Les défis</h4>
+          <ul class="items" style="margin-top:.3em;">
+            <li>S'adapter aux retours changeants du client</li>
+            <li>Documenter pour que le client soit autonome</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col">
+        <div class="ib">
+          <h4>Ce que j'emporte</h4>
+          <ul class="items items-gold" style="margin-top:.3em;">
+            <li>Un <strong style="color:var(--gold2);">portfolio réel</strong> — deux projets en production</li>
+            <li>Une méthode : maquette → prototype → WP → migration</li>
+            <li>L'envie d'aller plus loin : React, Vue.js, Angular</li>
+          </ul>
+        </div>
+        <div class="sk-list" style="margin-top:1.2em;">
+          <span class="sk sk-mar">PHP OOP</span>
+          <span class="sk sk-gold">WordPress</span>
+          <span class="sk sk-mar">Bootstrap 5</span>
+          <span class="sk sk-gold">GitHub Pages</span>
+          <span class="sk sk-mar">WPvivid</span>
+          <span class="sk sk-w">HTML sémantique</span>
+          <span class="sk sk-gold">CSS animations</span>
+          <span class="sk sk-w">MySQL / phpMyAdmin</span>
+          <span class="sk sk-w">MAMP</span>
+        </div>
+      </div>
+    </div>
+    <div class="deco-num">20</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       21 · CLIENT POTENTIEL — AGENCE N8
+  ══════════════════════════════════════════ -->
+  <section class="slide" data-title="Client potentiel — Agence N8">
+    <div class="stripe stripe-l stripe-gold"></div>
+    <span class="kicker kicker-gold">Et après le stage…</span>
+    <h2>Un premier client <em>potentiel</em></h2>
+    <div class="sep sep-gold"></div>
+    <div class="row top" style="margin-top:1.2em; gap:4%;">
+      <div class="col">
+        <div class="ib">
+          <h4>L'Agence Numéro 8 — Besançon</h4>
+          <p>Mon ancien maître de stage, de l'Agence N°8 : 8 pôles (marketing, digital, social, events, AI Factory…), certifiée Qualiopi. Membre du Club Partenaires d'Affaires.</p>
+        </div>
+        <div class="ib">
+          <h4>La mission</h4>
+          <p>Maquette statique livrée sur GitHub Pages — prête à montrer, à convertir en WordPress ou en site custom selon le besoin.</p>
+        </div>
+        <div class="tags" style="margin-top:1em;">
+          <span class="tag tag-gold">GitHub Pages</span>
+          <span class="tag tag-n">HTML / CSS</span>
+          <span class="tag tag-n">Prototype client</span>
+          <span class="tag tag-n">Agence N8 · Besançon</span>
+        </div>
+      </div>
+      <div class="col-44">
+        <div class="browser">
+          <div class="browser-bar">
+            <div class="bd bd1"></div><div class="bd bd2"></div><div class="bd bd3"></div>
+            <span class="burl">cruzax.github.io/agencen8.github.io/</span>
+          </div>
+          <img src="assets/Maquette_agence_nuumero8.png" style="width:100%; display:block; border-radius:0 0 4px 4px; object-fit:cover; max-height:52vh;">
+        </div>
+      </div>
+    </div>
+    <div class="deco-num deco-num-gold">N8</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       23 · LE WEB, C'EST PLUS QUE DES SITES
+  ══════════════════════════════════════════ -->
+  <section class="slide center" data-title="Le web, c'est plus que des sites">
+    <div class="stripe stripe-t stripe-mar"></div>
+    <span class="kicker kicker-mar">Perspective</span>
+    <h2>Le web,<br><em>c'est plus que des sites</em></h2>
+    <div class="sep sep-mar"></div>
+    <div class="g2" style="margin-top:1.2em; width:100%;">
+      <div style="background:var(--sur-card); border:1px solid var(--bdr); border-radius:8px; padding:1em 1.2em; text-align:left;">
+        <h3 style="font-size:clamp(13px,1.15vw,18px); margin-bottom:.4em;">📖 Guide communautaire</h3>
+        <p style="font-size:clamp(11px,.98vw,15px); color:var(--muted);">Un petit site statique pour centraliser des infos de quartier, un club ou une asso — sans CMS, sans coût d'hébergement.</p>
+      </div>
+      <div style="background:var(--sur-card); border:1px solid var(--bdr); border-radius:8px; padding:1em 1.2em; text-align:left;">
+        <h3 style="font-size:clamp(13px,1.15vw,18px); margin-bottom:.4em;">🥚 Minuteur de cuisine</h3>
+        <p style="font-size:clamp(11px,.98vw,15px); color:var(--muted);">3 min pour un œuf mollet, 11 min pour un œuf dur — une page HTML + JS, une notification Web API. Utile, immédiat, zéro dépendance.</p>
+      </div>
+      <div style="background:var(--sur-card); border:1px solid var(--bdr); border-radius:8px; padding:1em 1.2em; text-align:left;">
+        <h3 style="font-size:clamp(13px,1.15vw,18px); margin-bottom:.4em;">🎮 Mini-jeux web</h3>
+        <p style="font-size:clamp(11px,.98vw,15px); color:var(--muted);">Snake, Morpion, 2048 — du Canvas et quelques dizaines de lignes de JS. Des projets parfaits pour pratiquer la logique et impressionner un recruteur.</p>
+      </div>
+      <div style="background:var(--sur-card); border:1px solid var(--bdr); border-radius:8px; padding:1em 1.2em; text-align:left;">
+        <h3 style="font-size:clamp(13px,1.15vw,18px); margin-bottom:.4em;">⚡ Prototypes rapides</h3>
+        <p style="font-size:clamp(11px,.98vw,15px); color:var(--muted);">Valider une idée en quelques jours avec un vrai site déployé — pas une maquette figée, une vraie URL à partager.</p>
+      </div>
+    </div>
+    <div class="deco-num deco-num-mar" style="font-style:italic;">∞</div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       24 · MERCI
+  ══════════════════════════════════════════ -->
+  <section class="slide center" data-title="Merci">
+    <div class="stripe stripe-t stripe-gold"></div>
+    <span class="kicker kicker-gold">Soutenance DWWM · 2024 – 2025</span>
+    <h1 style="font-size:clamp(60px,9vw,130px);">Merci.</h1>
+    <div class="sep sep-gold" style="margin:.8em auto 1em;"></div>
+    <p class="lead">Des questions ?</p>
+    <p style="margin-top:2.2em; font-size:clamp(10px,.85vw,12px); color:var(--muted); letter-spacing:.08em;">
+      Benjamin Scheurer &nbsp;·&nbsp;
+      <a href="mailto:benjaminxben@gmail.com" style="color:var(--gold2); text-decoration:none;">benjaminxben@gmail.com</a>
+    </p>
+    <div class="deco-num deco-num-gold" style="font-style:italic; bottom:-2vh;">FIN</div>
+  </section>
+
+</div><!-- /.deck -->
+
+<!-- ── Navigation ── -->
+<div class="progress"><div class="pb" id="pb"></div></div>
+<span class="sti" id="sti"></span>
+<span class="snav" id="snav"></span>
+<div class="dots" id="dots"></div>
+<button class="nav nprev" id="prev" aria-label="Précédent">&#8249;</button>
+<button class="nav nnext" id="next" aria-label="Suivant">&#8250;</button>
+<button id="theme-toggle" aria-label="Changer le thème">🌙</button>
+
+<script src="js/nav.js" defer></script>
+<script src="js/theme.js" defer></script>
+</body>
+</html>

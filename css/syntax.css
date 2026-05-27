@@ -1,0 +1,27 @@
+/* ============================================================
+   SYNTAX.CSS — PHP syntax highlighting
+   ============================================================ */
+
+.phpcode {
+  font-family: 'Consolas', 'Fira Code', 'Courier New', monospace;
+  font-size: clamp(10.5px, .96vw, 13.5px);
+  line-height: 1.62;
+  color: #ABB2BF;
+  background: #0D0D0B;
+  padding: .9em 1.1em;
+  overflow: auto;
+  max-height: 54vh;
+  margin: 0;
+  white-space: pre;
+  scrollbar-width: thin;
+  scrollbar-color: #2a2a28 transparent;
+}
+
+/* ── Tokens ── */
+.kw  { color: #C084FC; }   /* keywords : final, class, function, return… */
+.fn  { color: #61AFEF; }   /* WP functions : add_action, wp_mail… */
+.str { color: #A3BE8C; }   /* strings */
+.var { color: #E06C75; }   /* variables : $this, $_POST… */
+.cm  { color: #4B5263; font-style: italic; }   /* comments */
+.cn  { color: #E5C07B; }   /* class & method names */
+.num { color: #D19A66; }   /* numbers & booleans */

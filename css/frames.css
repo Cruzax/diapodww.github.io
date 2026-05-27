@@ -1,0 +1,149 @@
+/* ============================================================
+   FRAMES.CSS — Browser · Phone · Codewin · Cap · Scr
+   ============================================================ */
+
+/* ── BROWSER FRAME ── */
+.browser {
+  background: #E8E2D8;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, .1);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, .12);
+}
+.browser-bar {
+  background: #DDD6CA;
+  padding: .5em 1em;
+  display: flex;
+  align-items: center;
+  gap: .4em;
+  border-bottom: 1px solid rgba(0, 0, 0, .08);
+}
+.bd   { width: 8px; height: 8px; border-radius: 50%; }
+.bd1  { background: #FF5F57; }
+.bd2  { background: #FEBC2E; }
+.bd3  { background: #28C840; }
+.burl {
+  flex: 1;
+  margin-left: .6em;
+  background: rgba(0, 0, 0, .08);
+  border-radius: 3px;
+  padding: .18em .65em;
+  font-size: clamp(8px, .68vw, 10px);
+  color: rgba(28, 21, 18, .45);
+  font-family: monospace;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.browser img {
+  width: 100%;
+  display: block;
+  max-height: 52vh;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* ── PHONE FRAME ── */
+.phone {
+  background: #E4DDD4;
+  border-radius: 26px;
+  overflow: hidden;
+  border: 2.5px solid #C8C0B4;
+  box-shadow: 0 16px 44px rgba(0, 0, 0, .14);
+  width: clamp(110px, 16vw, 210px);
+  flex-shrink: 0;
+}
+.phone-notch {
+  height: 22px;
+  background: #D6CFC6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.phone-notch::after {
+  content: '';
+  width: 44px;
+  height: 7px;
+  background: #C4BCB2;
+  border-radius: 4px;
+}
+.phone img {
+  width: 100%;
+  display: block;
+  max-height: 50vh;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* ── CODE WINDOW ── */
+.codewin {
+  background: #0D0D0B;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .07);
+  box-shadow: 0 20px 56px rgba(0, 0, 0, .5);
+}
+.codewin-bar {
+  background: #141412;
+  padding: .45em .9em;
+  display: flex;
+  align-items: center;
+  gap: .5em;
+  border-bottom: 1px solid rgba(255, 255, 255, .05);
+}
+.codewin-bar span {
+  font-size: clamp(9px, .8vw, 12px);
+  color: rgba(255, 255, 255, .22);
+  font-family: monospace;
+}
+.codewin img {
+  width: 100%;
+  display: block;
+  max-height: 54vh;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* ── CAPTURE SIMPLE ── */
+.cap {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, .1);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .1);
+}
+.cap img { width: 100%; display: block; }
+
+/* ── PLACEHOLDER SCREEN ── */
+.scr {
+  border: 1px dashed rgba(0, 0, 0, .18);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .35em;
+  padding: .7em;
+  color: rgba(28, 21, 18, .35);
+  font-size: clamp(10px, .82vw, 12px);
+  font-weight: 500;
+  text-align: center;
+  min-height: 72px;
+  background: rgba(0, 0, 0, .02);
+}
+.scr .ic { font-size: clamp(16px, 1.6vw, 22px); opacity: .35; }
+.scr .lb { font-size: clamp(9px, .72vw, 10px); color: rgba(28, 21, 18, .22); padding: 0 .5em; }
+
+/* ── DARK MODE ── */
+html[data-theme="dark"] .browser            { background: #161512; border: 1px solid rgba(255,255,255,.08); box-shadow: 0 24px 64px rgba(0,0,0,.55); }
+html[data-theme="dark"] .browser-bar        { background: #1E1C18; border-bottom: 1px solid rgba(255,255,255,.06); }
+html[data-theme="dark"] .burl               { background: rgba(255,255,255,.06); color: rgba(255,255,255,.28); }
+
+html[data-theme="dark"] .phone              { background: #0F0E0C; border: 2.5px solid #2A2820; box-shadow: 0 24px 56px rgba(0,0,0,.6); }
+html[data-theme="dark"] .phone-notch        { background: #0A0908; }
+html[data-theme="dark"] .phone-notch::after { background: #1A1916; }
+
+html[data-theme="dark"] .cap                { border: 1px solid rgba(255,255,255,.07); box-shadow: 0 14px 42px rgba(0,0,0,.45); }
+
+html[data-theme="dark"] .scr                { border: 1px dashed rgba(255,255,255,.1); color: rgba(255,255,255,.18); background: transparent; }
+html[data-theme="dark"] .scr .lb            { color: rgba(255,255,255,.14); }
+html[data-theme="dark"] .scr .ic            { opacity: .25; }

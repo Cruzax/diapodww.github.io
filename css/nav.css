@@ -1,0 +1,120 @@
+/* ============================================================
+   NAV.CSS — Progress bar · Dots · Boutons · Theme toggle
+   ============================================================ */
+
+/* ── BARRE DE PROGRESSION ── */
+.progress {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
+  background: rgba(0, 0, 0, .08);
+  z-index: 300;
+}
+.pb {
+  height: 100%;
+  background: var(--white);
+  opacity: .4;
+  transition: width .45s cubic-bezier(.22, 1, .36, 1);
+}
+
+/* ── TITRE & COMPTEUR ── */
+.sti {
+  position: fixed;
+  bottom: 14px; left: 16px;
+  font-size: 10px;
+  color: rgba(28, 21, 18, .3);
+  z-index: 300;
+  max-width: 50vw;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.snav {
+  position: fixed;
+  bottom: 14px; right: 16px;
+  font-size: 10px;
+  color: rgba(28, 21, 18, .35);
+  z-index: 300;
+  letter-spacing: .1em;
+  font-weight: 500;
+}
+
+/* ── BOUTONS PRÉCÉDENT / SUIVANT ── */
+.nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: rgba(28, 21, 18, .18);
+  width: 32px; height: 32px;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 300;
+  transition: color .2s;
+}
+.nav:hover { color: rgba(28, 21, 18, .5); }
+.nprev { left: 8px; }
+.nnext { right: 8px; }
+
+/* ── DOTS ── */
+.dots {
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 5px;
+  z-index: 300;
+}
+.dot {
+  width: 3px; height: 3px;
+  border-radius: 50%;
+  background: rgba(28, 21, 18, .2);
+  cursor: pointer;
+  transition: all .25s;
+  border: none;
+  padding: 0;
+}
+.dot.on {
+  background: var(--white);
+  opacity: .7;
+  transform: scale(1.6);
+}
+
+/* ── THEME TOGGLE ── */
+#theme-toggle {
+  position: fixed;
+  top: 14px; right: 14px;
+  z-index: 300;
+  width: 28px; height: 28px;
+  border-radius: 6px;
+  border: 1px solid var(--bdr);
+  background: var(--sur);
+  color: var(--muted);
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color .2s, background .2s;
+  padding: 0;
+  line-height: 1;
+}
+#theme-toggle:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+/* ── DARK MODE ── */
+html[data-theme="dark"] .progress           { background: rgba(255,255,255,.04); }
+html[data-theme="dark"] .pb                 { opacity: .3; }
+html[data-theme="dark"] .sti                { color: rgba(255,255,255,.16); }
+html[data-theme="dark"] .snav               { color: rgba(255,255,255,.18); }
+html[data-theme="dark"] .nav                { color: rgba(255,255,255,.15); }
+html[data-theme="dark"] .nav:hover          { color: rgba(255,255,255,.5); }
+html[data-theme="dark"] .dot                { background: rgba(255,255,255,.2); }
+html[data-theme="dark"] .dot.on             { opacity: .6; }
